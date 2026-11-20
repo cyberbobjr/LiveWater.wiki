@@ -26,3 +26,4 @@ New here? Start with [Getting started](https://github.com/cyberbobjr/LiveWater/w
 - [For modders](https://github.com/cyberbobjr/LiveWater/wiki/EN-06-for-modders): the public API and its revisions.
 - [Removing the mod](https://github.com/cyberbobjr/LiveWater/wiki/EN-07-removing-the-mod): how to take LiveWater out of a world.
 - [Multiplayer](https://github.com/cyberbobjr/LiveWater/wiki/EN-08-multiplayer): what to know on a server.
+- [Viewpoint](https://github.com/cyberbobjr/LiveWater/wiki/EN-09-viewpoint): optional 3D models for the Viewpoint first-person view.

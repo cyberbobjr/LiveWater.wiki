@@ -28,3 +28,4 @@ Première fois ? Commencez par [Premiers pas](https://github.com/cyberbobjr/Live
 - [Pour les moddeurs](https://github.com/cyberbobjr/LiveWater/wiki/FR-06-pour-les-moddeurs) : l'API publique et ses révisions.
 - [Retirer le mod](https://github.com/cyberbobjr/LiveWater/wiki/FR-07-retirer-le-mod) : comment sortir LiveWater d'un monde.
 - [Multijoueur](https://github.com/cyberbobjr/LiveWater/wiki/FR-08-multijoueur) : ce qu'il faut savoir sur un serveur.
+- [Viewpoint](https://github.com/cyberbobjr/LiveWater/wiki/FR-09-viewpoint) : modèles 3D facultatifs pour la vue à la première personne Viewpoint.

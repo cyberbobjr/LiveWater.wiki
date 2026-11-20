@@ -14,6 +14,7 @@
 - [For modders](https://github.com/cyberbobjr/LiveWater/wiki/EN-06-for-modders)
 - [Removing the mod](https://github.com/cyberbobjr/LiveWater/wiki/EN-07-removing-the-mod)
 - [Multiplayer](https://github.com/cyberbobjr/LiveWater/wiki/EN-08-multiplayer)
+- [Viewpoint](https://github.com/cyberbobjr/LiveWater/wiki/EN-09-viewpoint)
 
 [Français](https://github.com/cyberbobjr/LiveWater/wiki/FR-Home)
 
@@ -29,6 +30,7 @@
 - [Pour les moddeurs](https://github.com/cyberbobjr/LiveWater/wiki/FR-06-pour-les-moddeurs)
 - [Retirer le mod](https://github.com/cyberbobjr/LiveWater/wiki/FR-07-retirer-le-mod)
 - [Multijoueur](https://github.com/cyberbobjr/LiveWater/wiki/FR-08-multijoueur)
+- [Viewpoint](https://github.com/cyberbobjr/LiveWater/wiki/FR-09-viewpoint)
 
 [English](https://github.com/cyberbobjr/LiveWater/wiki/EN-Home)
 
